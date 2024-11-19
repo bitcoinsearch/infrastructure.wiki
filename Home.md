@@ -9,12 +9,22 @@ The [data pipeline](#data-pipeline) can be broken down into the following stages
 5. 🍽️ [**Serve**](#%EF%B8%8F-serve): Provide access points and efficient search/query capabilities
 6. 💡 [**Consume**](#-consume): Retrieve and use the data to create value
 
-In addition to these core stages, there are cross-cutting concerns and challenges that affect all stages of the data pipeline:
+## Current Priorities
+These are cross-cutting concerns and challenges that affect all stages of the data pipeline:
+- 🤖 Flexible multi-source [[scraperV2]] with modular architecture for streamlined data ingestion and processing.
+  - ✅ introduced with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81)
+  - 🛠️ Add [additional sources](#-ingest)
+  - 📌 Assess support for different types of sources
+- 🧩 **[[Chunking]]** Strategy to improve contextual retrieval.
+  - 🛠️ Researching semantic chunking and optimum chunking strategy
+- ⚖️ **[[Evaluation]]** Framework to guide refinements across the [data pipeline](#data-pipeline).
+  - 🛠️ Researching evaluation strategies
+- 📡 **Monitoring** to ensure reliability, data quality and overall system health.
+  - 📌 Central logging for data collection events
+  - 📌 Automated alerts for scraper failures or data collection issues
 - 🗣️ **Terminology inconsistencies** across the infrastructure complicate understanding and documentation.
   - See [Proposal for Terminology Standardization](https://github.com/bitcoinsearch/scraper/issues/89).
-- 🧩 **[[Chunking]]** Strategy to improve contextual retrieval.
-- ⚖️ **[[RAG Evaluation]]** Framework to guide refinements across the [data pipeline](#data-pipeline).
-- 📡 **Monitoring** to ensure reliability, data quality and overall system health.
+  - 🛠️ [[scraperV2]] is using this new terminology
 
 # Objectives 
 
