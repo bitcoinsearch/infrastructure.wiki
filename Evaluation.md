@@ -1,4 +1,14 @@
 ## Overview
+The RAG pipeline has many different levers to tweak, so it's hard to know what's going wrong, what to change, where to start.
+We need an evaluation framework, and that's what this is about. 
+
+We are dealing with two distinct systems:
+- the search system (**Bitcoin Search API**)
+- the question answering (QA) system (**chat-btc**)
+
+The search system acts as the backbone, fetching relevant information upon which the QA system builds its answers. A comprehensive evaluation strategy should include both systems, assessing them individually and how well they integrate and complement each other in providing accurate, relevant answers to the user's queries.
+
+## RAG
 Retrieval-Augmented Generation (RAG) is the practice of incorporating custom user-provided data sets in generative AI workflows. This is done to augment the capabilities of Large Language Models (LLMs) with data that was not included in its original training dataset.
 
 [chat-btc](https://github.com/bitcoinsearch/chat-btc) is a simple, suboptimal RAG application with the following approach:
@@ -18,9 +28,6 @@ The biggest difference with our approach and most of the **Simple / Naive RAG** 
 - usage of [[embeddings]] and vector databases instead of full-text search and Elasticsearch
 
 Additionally, there are numerous RAG improvement techniques, but we can't really assess and improve our current setup with an evaluation framework.
-
-The RAG pipeline has many different levers to tweak, so it's hard to know what's going wrong, what to change, where to start.
-We need an evaluation framework, and that's what this is about. 
 
 ## Evaluation 
 
