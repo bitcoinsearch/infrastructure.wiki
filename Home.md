@@ -9,14 +9,40 @@ The [data pipeline](#data-pipeline) can be broken down into the following stages
 5. 🍽️ [**Serve**](#%EF%B8%8F-serve): Provide access points and efficient search/query capabilities
 6. 💡 [**Consume**](#-consume): Retrieve and use the data to create value
 
-## Moving Forward
 
+## Focus Areas
 
-## Current Priorities
+Each task is prefixed with an emoji that represents its current status: Backlog (📌), In Progress (🔨), Done (✅).
+### 🧠 Understand the Data Pipeline
+Gain insights into the current state of the data pipeline, identify strengths, weaknesses, and opportunities for refinement.
 
+### Streamline Data Ingestion and Processing
+Create a flexible and modular framework for ingesting and managing diverse data sources efficiently.
+- 🤖 ScraperV2: A modular, flexible scraper designed for streamlined data ingestion.
+  - ✅ Introduced with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81).
 
+### Improve Contextual Retrieval
+Develop strategies and tools to enhance the relevance of retrieved information.
 
-These are cross-cutting concerns and challenges that affect all stages of the data pipeline:
+### ⚖️ Guide Refinements with Evaluation Strategies
+Establish a robust evaluation framework to measure and guide improvements in the data pipeline.
+
+### 📡 Monitor System Health and Reliability
+Ensure the data pipeline’s stability and quality through centralized monitoring and automated alerts.
+- 📌 Central logging for data collection events
+- 📌 Automated alerts for scraper failures or data collection issues
+
+2. Streamline data ingestion and processing
+
+3. Evaluate in order to be able to guide refinements across the [data pipeline](#data-pipeline)
+
+4. Improve
+
+- Look at the data and understand the current state of the data pipeline
+  - ✅ Sources Explorer at [`/sources`](https://bitcoinsearch.xyz/sources)
+    - additional improvement with [PR#150](https://github.com/bitcoinsearch/bitcoinsearch-app/pull/150)
+  - 🛠️ Document the [data infrastructure](https://github.com/bitcoinsearch/infrastructure)
+  - 📌 Speakers Explorer at [`/speakers`](https://bitcoinsearch.xyz/speakers)
 - 🤖 Flexible multi-source [[scraperV2]] with modular architecture for streamlined data ingestion and processing.
   - ✅ introduced with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81)
   - 🛠️ Add [additional sources](#-ingest)
