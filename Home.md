@@ -9,7 +9,13 @@ The [data pipeline](#data-pipeline) can be broken down into the following stages
 5. 🍽️ [**Serve**](#%EF%B8%8F-serve): Provide access points and efficient search/query capabilities
 6. 💡 [**Consume**](#-consume): Retrieve and use the data to create value
 
+## Moving Forward
+
+
 ## Current Priorities
+
+
+
 These are cross-cutting concerns and challenges that affect all stages of the data pipeline:
 - 🤖 Flexible multi-source [[scraperV2]] with modular architecture for streamlined data ingestion and processing.
   - ✅ introduced with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81)
