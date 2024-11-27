@@ -35,7 +35,7 @@ Analyze and document the scattered components of the data pipeline to uncover in
 ## ⚙️ Streamline Data Ingestion and Processing
 Establish a flexible and modular framework for ingesting and managing diverse data sources efficiently. This will create a more scalable and maintainable infrastructure for future growth.
 - ✅ Introduced [[scraperV2]] with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81)
-- 🛠️ Add support for Bitcoin Core PR Review Club
+- ✅ Add support for Bitcoin Core PR Review Club
 - 🛠️ [Add new StackExchange scraper](https://github.com/bitcoinsearch/scraper/pull/88)
 - 📌 Activate [[scraperV2]]
 - 📌 Assess support for different types of sources: Research papers, Release docs, awesome-x pages, Twitter threads, Medium
@@ -47,7 +47,7 @@ The data pipeline has many different levers to tweak, so it's hard to know what'
 ## 🔍 Improve Information Retrieval
 Develop strategies and tools to enable more precise and contextually relevant information retrieval, benefiting both current and future products.
 - 🛠️ Research [[chunking]] strategies
-- 🛠️ Create [topics-index](https://github.com/bitcoinsearch/topics-index) as a comprehensive list of topics that can be used across the infrastructure
+- ✅ Create [topics-index](https://github.com/bitcoinsearch/topics-index) as a comprehensive list of topics that can be used across the infrastructure
 - 📌 Refine topic extraction using the new topics-index and integrate into [[scraperV2]].
 
 ## 📡 Monitor System Health and Reliability
