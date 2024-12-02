@@ -37,7 +37,7 @@ Establish a flexible and modular framework for ingesting and managing diverse da
 - ✅ Introduced [[scraperV2]] with [PR#81](https://github.com/bitcoinsearch/scraper/pull/81)
 - ✅ Add support for Bitcoin Core PR Review Club
 - ✅ [Add new StackExchange scraper](https://github.com/bitcoinsearch/scraper/pull/90)
-- 📌 Activate [[scraperV2]]
+- 🛠️ Activate [[scraperV2]]
 - 📌 Assess support for different types of sources: Research papers, Release docs, awesome-x pages, Twitter threads, Medium
 
 ## ⚖️ Develop Metrics to Guide Improvements
