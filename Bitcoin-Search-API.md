@@ -134,7 +134,7 @@ Sorted Search:
 ```
 
 
-### `/sourceDocuments`
+## `/sourceDocuments`
 
 **Path**: [`/api/elasticSearchProxy/sourceDocuments`](https://github.com/bitcoinsearch/bitcoinsearch-app/blob/main/src/pages/api/elasticSearchProxy/sourceDocuments.ts)  
 **Method**: POST  
