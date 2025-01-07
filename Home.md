@@ -25,9 +25,9 @@ Each action item is prefixed with an emoji that represents its current status: B
 ## 🧠 Audit and Document the Data Pipeline
 Analyze and document the scattered components of the data pipeline to uncover inconsistencies and define a unified framework for understanding our data infrastructure and enable better decision-making.
 - ✅ Create a [Sources Explorer](https://bitcoinsearch.xyz/sources) for easy access to available sources, resources and individual documents.
-  - 🛠️ Enhanced with [PR#150](https://github.com/bitcoinsearch/bitcoinsearch-app/pull/150)
+  - ✅ Enhanced with [PR#150](https://github.com/bitcoinsearch/bitcoinsearch-app/pull/150)
+- 🛠️ Replace `/sources` with `/explore` page, generalizing document exploration to include sources, authors, and tags. [PR#155](https://github.com/bitcoinsearch/bitcoinsearch-app/pull/155)
 - 🛠️ Create a point of reference for the data infrastructure at [bitcoinsearch/infrastructure](https://github.com/bitcoinsearch/infrastructure).
-- 📌 Create a Speakers Explorer to detect inconsistencies between speaker names from different sources.
 - 🛠️ Address terminology inconsistencies across the infrastructure to simplify understanding and documentation.
    - See [Proposal for Terminology Standardization](https://github.com/bitcoinsearch/scraper/issues/89).
    - [[scraperV2]] is using this new terminology
